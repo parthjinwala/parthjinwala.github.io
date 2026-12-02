@@ -65,11 +65,7 @@
             </ul>
           </nav>
 
-          <div
-            class="theme-switch"
-            role="group"
-            aria-label="Color theme"
-          >
+          <div class="theme-switch" role="group" aria-label="Color theme">
             <button
               type="button"
               class="theme-btn"
@@ -128,138 +124,57 @@
     </header>
 
     <main id="main-content">
-      <!-- Opening Screen: Monumental Architectural Headline + Interactive Telemetry Stage -->
+      <!-- Opening Screen: Monumental Headline + Full-Width Architectural Artwork -->
       <section class="hero" id="top" aria-labelledby="hero-title">
         <div class="container">
-          <div class="hero-head">
-            <h1 class="hero-title" id="hero-title">Parth Jinwala</h1>
+          <h1 class="hero-title" id="hero-title">Parth Jinwala</h1>
+
+          <div class="hero-subgrid">
             <p class="hero-summary">
               Senior Software Engineer at Google SecOps in Bengaluru. Building
               Agentic AI workflows that turn raw security telemetry into
               queryable data at scale.
             </p>
-            <div class="hero-actions">
-              <a
-                class="btn-primary"
-                id="hero-linkedin-cta"
-                href="https://www.linkedin.com/in/parth-jinwala-14355141/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <span>Connect on LinkedIn</span>
-                <svg
-                  width="16"
-                  height="16"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  aria-hidden="true"
-                >
-                  <path
-                    d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25"
-                    stroke="currentColor"
-                    stroke-width="1.75"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </a>
 
-              <div class="inline-links">
-                <a
-                  class="text-link"
-                  href="https://github.com/parthjinwala"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  GitHub
-                </a>
-                <a class="text-link" href="#experience">Career timeline</a>
-              </div>
-            </div>
+            <a
+              class="btn-primary"
+              id="hero-linkedin-cta"
+              href="https://www.linkedin.com/in/parth-jinwala-14355141/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Connect on LinkedIn</span>
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
           </div>
 
-          <!-- Interactive Telemetry Normalization Stage -->
-          <div
-            class="telemetry-stage"
-            id="telemetry-stage"
-            aria-label="Interactive security telemetry normalization preview"
-          >
-            <div class="stage-bar">
-              <div class="stage-title-group">
-                <p class="stage-title">Automated parser synthesis</p>
-                <p class="stage-hint">
-                  Select a raw log source or hover a field to trace how raw
-                  telemetry maps to structured schema.
-                </p>
-              </div>
-
-              <div
-                class="segmented"
-                role="tablist"
-                aria-label="Security telemetry examples"
-              >
-                <button
-                  type="button"
-                  class="segmented-btn"
-                  id="tab-firewall"
-                  role="tab"
-                  aria-selected="true"
-                  data-sample="firewall"
-                >
-                  Firewall
-                </button>
-                <button
-                  type="button"
-                  class="segmented-btn"
-                  id="tab-iam"
-                  role="tab"
-                  aria-selected="false"
-                  data-sample="iam"
-                >
-                  Cloud IAM
-                </button>
-                <button
-                  type="button"
-                  class="segmented-btn"
-                  id="tab-endpoint"
-                  role="tab"
-                  aria-selected="false"
-                  data-sample="endpoint"
-                >
-                  Endpoint
-                </button>
-              </div>
+          <figure class="hero-plate">
+            <div class="hero-plate-frame">
+              <img
+                class="hero-plate-img"
+                id="hero-plate-img"
+                src="assets/telemetry-strata.jpg"
+                alt="Architectural print showing tangled signal lines resolving into parallel horizontal lines and structured cobalt bars"
+                width="1408"
+                height="768"
+                fetchpriority="high"
+              />
             </div>
-
-            <div class="stage-grid">
-              <div class="stage-pane">
-                <p class="stage-pane-label">Raw unstructured telemetry</p>
-                <p class="raw-log" id="raw-log-output"></p>
-                <p class="stage-footnote" id="stage-source-note"></p>
-              </div>
-
-              <div class="stage-connector" aria-hidden="true">
-                <svg
-                  class="stage-arrow"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                >
-                  <path
-                    d="M5 12H19M19 12L13.5 6.5M19 12L13.5 17.5"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-              </div>
-
-              <div class="stage-pane">
-                <p class="stage-pane-label">Normalized queryable record</p>
-                <ul class="schema-list" id="schema-output"></ul>
-              </div>
-            </div>
-          </div>
+          </figure>
         </div>
       </section>
 
@@ -294,21 +209,7 @@
               </p>
             </div>
 
-            <aside class="about-aside" aria-label="Profile overview">
-              <figure class="editorial-figure">
-                <img
-                  src="assets/telemetry-strata.jpg"
-                  alt="Geometric architectural illustration showing chaotic signal lines resolving into parallel structured strata"
-                  width="1280"
-                  height="720"
-                  loading="lazy"
-                />
-                <figcaption class="editorial-caption">
-                  From unstructured signal streams to deterministic, queryable
-                  structure.
-                </figcaption>
-              </figure>
-
+            <aside aria-label="Profile overview">
               <dl class="facts-list">
                 <div class="fact-row">
                   <dt>Based in</dt>
@@ -320,7 +221,9 @@
                 </div>
                 <div class="fact-row">
                   <dt>Focus areas</dt>
-                  <dd>Agentic AI workflows, data normalization, parser generation</dd>
+                  <dd>
+                    Agentic AI workflows, data normalization, parser generation
+                  </dd>
                 </div>
                 <div class="fact-row">
                   <dt>Languages</dt>
@@ -329,6 +232,19 @@
                 <div class="fact-row">
                   <dt>Daily tools</dt>
                   <dd>GitHub Copilot, Replit Agent, Wispr Flow, Adobe Express</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>GitHub</dt>
+                  <dd>
+                    <a
+                      class="fact-link"
+                      href="https://github.com/parthjinwala"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      github.com/parthjinwala
+                    </a>
+                  </dd>
                 </div>
               </dl>
             </aside>
