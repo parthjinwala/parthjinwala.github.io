@@ -3,607 +3,405 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Parth Jinwala | Senior Software Engineer at Google SecOps</title>
+    <title>Parth Jinwala | Senior Software Engineer, Google SecOps</title>
     <meta
       name="description"
-      content="Personal bio of Parth Jinwala, Senior Software Engineer at Google SecOps in Bengaluru building Agentic AI workflows for security data normalization at scale. Ex-Microsoft, Credit Suisse, IIT Kharagpur."
+      content="Parth Jinwala is a Senior Software Engineer at Google SecOps in Bengaluru, building Agentic AI workflows that turn raw security telemetry into queryable data at scale. Ex-Microsoft, Credit Suisse, IIT Kharagpur."
     />
     <meta name="author" content="Parth Jinwala" />
+    <meta name="theme-color" content="#0A0F1D" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://parthjinwala.github.io/" />
-    <meta
-      property="og:title"
-      content="Parth Jinwala | Senior Software Engineer at Google SecOps"
-    />
+    <meta property="og:title" content="Parth Jinwala | Senior Software Engineer, Google SecOps" />
     <meta
       property="og:description"
-      content="Building Agentic AI workflows at Google SecOps that turn raw security telemetry into queryable, normalized data at scale."
+      content="Building Agentic AI workflows that turn messy, unstructured security telemetry into data machines can reason over, at scale."
     />
-    <meta
-      property="og:image"
-      content="https://parthjinwala.github.io/assets/telemetry-strata.jpg"
-    />
+    <meta property="og:image" content="https://parthjinwala.github.io/assets/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script>
-      (function () {
-        var saved = localStorage.getItem("pj-theme");
-        var prefersDark =
-          window.matchMedia &&
-          window.matchMedia("(prefers-color-scheme: dark)").matches;
-        if (saved === "dark" || (!saved && prefersDark)) {
-          document.documentElement.setAttribute("data-theme", "dark");
-        }
-      })();
-    </script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header" id="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#top" aria-label="Parth Jinwala home">
+        <a class="brand" href="#top" aria-label="Parth Jinwala, back to top">
           <span class="brand-mark" aria-hidden="true"></span>
-          <span>Parth Jinwala</span>
+          Parth Jinwala
         </a>
 
-        <div class="header-controls">
-          <nav aria-label="Primary navigation">
-            <ul class="nav-links">
-              <li><a href="#about">About</a></li>
-              <li><a href="#experience">Experience</a></li>
-              <li><a href="#education">Education</a></li>
-              <li><a href="#recognition">Recognition</a></li>
-              <li><a href="#contact">Contact</a></li>
-            </ul>
-          </nav>
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#recognition">Recognition</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
 
-          <div class="theme-switch" role="group" aria-label="Color theme">
-            <button
-              type="button"
-              class="theme-btn"
-              id="theme-light"
-              data-theme-option="light"
-              aria-pressed="true"
-            >
-              Light
-            </button>
-            <button
-              type="button"
-              class="theme-btn"
-              id="theme-dark"
-              data-theme-option="dark"
-              aria-pressed="false"
-            >
-              Dark
-            </button>
-          </div>
-
-          <button
-            type="button"
-            class="mobile-menu-toggle"
-            id="mobile-menu-toggle"
-            aria-expanded="false"
-            aria-controls="mobile-drawer"
-            aria-label="Open navigation menu"
-          >
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 20 20"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M3 5.5H17M3 10H17M3 14.5H17"
-                stroke="currentColor"
-                stroke-width="1.75"
-                stroke-linecap="round"
-              />
-            </svg>
-          </button>
-        </div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open menu"
+        >
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 6H17M3 14H17" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+        </button>
       </div>
 
       <div class="mobile-drawer" id="mobile-drawer">
-        <ul class="mobile-drawer-list">
+        <ul class="container">
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a href="#education">Education</a></li>
           <li><a href="#recognition">Recognition</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
     </header>
 
-    <main id="main-content">
-      <!-- Opening Screen: Monumental Headline + Full-Width Architectural Artwork -->
+    <main id="main">
+      <!-- Hero: living canvas where tangled signal streams resolve into ordered lanes -->
       <section class="hero" id="top" aria-labelledby="hero-title">
-        <div class="container">
+        <canvas class="flow-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+
+        <div class="container hero-content" id="hero-content">
           <h1 class="hero-title" id="hero-title">Parth Jinwala</h1>
 
-          <div class="hero-subgrid">
-            <p class="hero-summary">
-              Senior Software Engineer at Google SecOps in Bengaluru. Building
-              Agentic AI workflows that turn raw security telemetry into
-              queryable data at scale.
+          <div class="hero-row">
+            <p class="hero-lede">
+              <strong>Senior Software Engineer at Google SecOps.</strong>
+              I build Agentic AI workflows that turn raw security telemetry into
+              data machines can reason over.
             </p>
 
             <a
-              class="btn-primary"
-              id="hero-linkedin-cta"
+              class="btn"
+              id="hero-cta"
               href="https://www.linkedin.com/in/parth-jinwala-14355141/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <span>Connect on LinkedIn</span>
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 16 16"
-                fill="none"
-                aria-hidden="true"
-              >
-                <path
-                  d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25"
-                  stroke="currentColor"
-                  stroke-width="1.75"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
+              Connect on LinkedIn
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </a>
           </div>
-
-          <figure class="hero-plate">
-            <div class="hero-plate-frame">
-              <img
-                class="hero-plate-img"
-                id="hero-plate-img"
-                src="assets/telemetry-strata.jpg"
-                alt="Architectural print showing tangled signal lines resolving into parallel horizontal lines and structured cobalt bars"
-                width="1408"
-                height="768"
-                fetchpriority="high"
-              />
-            </div>
-          </figure>
         </div>
       </section>
 
-      <!-- About Section -->
-      <section class="section" id="about" aria-labelledby="about-heading">
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" id="about-heading">About</h2>
+      <!-- About -->
+      <section class="section section--paper" id="about" aria-labelledby="about-title">
+        <div class="container about-grid">
+          <div class="about-side">
+            <h2 class="section-title" id="about-title">About</h2>
+
+            <dl class="facts">
+              <div class="fact">
+                <dt>Based in</dt>
+                <dd>Bengaluru, India</dd>
+              </div>
+              <div class="fact">
+                <dt>Team</dt>
+                <dd>Data normalization and parsing, Google SecOps</dd>
+              </div>
+              <div class="fact">
+                <dt>Languages</dt>
+                <dd>English, Gujarati</dd>
+              </div>
+              <div class="fact">
+                <dt>Daily tools</dt>
+                <dd>GitHub Copilot, Replit Agent, Wispr Flow, Adobe Express</dd>
+              </div>
+            </dl>
           </div>
 
-          <div class="about-grid">
-            <div class="about-prose">
+          <div class="about-main">
+            <p class="statement" id="statement">
+              I build systems that turn messy, unstructured data into something
+              machines can actually reason over <span class="signal">AT SCALE</span>.
+            </p>
+
+            <div class="about-body">
               <p>
-                I build systems that turn messy, unstructured data into
-                something machines can actually reason over AT SCALE. At Google
-                SecOps, I work on Agentic AI workflows for the data
-                normalization and parsing team, with a focus on automating
-                parser generation. The goal: reduce the human bottleneck in
-                getting raw security telemetry to a state where it's queryable,
-                meaningful, faster and at greater scale than manual pipelines
-                allow.
+                At Google SecOps, I work on Agentic AI workflows for the data
+                normalization and parsing team, with a focus on automating parser
+                generation. The goal: reduce the human bottleneck in getting raw
+                security telemetry to a state where it's queryable, meaningful,
+                faster and at greater scale than manual pipelines allow.
               </p>
               <p>
-                Before joining Google, I spent nearly five years at Microsoft in
-                Bengaluru, growing from Software Engineer (L60) to Senior
-                Software Engineer (L63). Earlier in my career, I worked as a
-                Software Developer at Credit Suisse in Pune and interned with
-                the High Performance Analog Interface Transceivers test team at
-                Texas Instruments. I studied Electrical Engineering at IIT
-                Kharagpur, where I also spent evenings on stage with Technology
-                Dramatics Society: Encore and the RK Hall dramatics team.
+                Before Google, I spent nearly five years at Microsoft in Bengaluru,
+                growing from Software Engineer to Senior Software Engineer, after
+                starting my career as a developer at Credit Suisse. I studied
+                Electrical Engineering at IIT Kharagpur, where I was also part of
+                the Technology Dramatics Society: Encore and the RK Hall dramatics
+                team.
               </p>
             </div>
-
-            <aside aria-label="Profile overview">
-              <dl class="facts-list">
-                <div class="fact-row">
-                  <dt>Based in</dt>
-                  <dd>Bengaluru, Karnataka, India</dd>
-                </div>
-                <div class="fact-row">
-                  <dt>Current role</dt>
-                  <dd>Senior Software Engineer, Google SecOps</dd>
-                </div>
-                <div class="fact-row">
-                  <dt>Focus areas</dt>
-                  <dd>
-                    Agentic AI workflows, data normalization, parser generation
-                  </dd>
-                </div>
-                <div class="fact-row">
-                  <dt>Languages</dt>
-                  <dd>English (Full professional), Gujarati (Native)</dd>
-                </div>
-                <div class="fact-row">
-                  <dt>Daily tools</dt>
-                  <dd>GitHub Copilot, Replit Agent, Wispr Flow, Adobe Express</dd>
-                </div>
-                <div class="fact-row">
-                  <dt>GitHub</dt>
-                  <dd>
-                    <a
-                      class="fact-link"
-                      href="https://github.com/parthjinwala"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      github.com/parthjinwala
-                    </a>
-                  </dd>
-                </div>
-              </dl>
-            </aside>
           </div>
         </div>
       </section>
 
-      <!-- Experience Section -->
-      <section
-        class="section"
-        id="experience"
-        aria-labelledby="experience-heading"
-      >
+      <!-- Experience -->
+      <section class="section section--ink" id="experience" aria-labelledby="experience-title">
         <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" id="experience-heading">Experience</h2>
+          <div class="section-head">
+            <h2 class="section-title" id="experience-title">Experience</h2>
+            <p class="section-note">
+              Each bar is a chapter, from IIT Kharagpur to Google. Select one to
+              jump to the details.
+            </p>
+          </div>
 
-            <div
-              class="segmented"
-              role="group"
-              aria-label="Filter career timeline"
-            >
-              <button
-                type="button"
-                class="segmented-btn"
-                id="filter-all"
-                data-filter="all"
-                aria-pressed="true"
-              >
-                All roles
-              </button>
-              <button
-                type="button"
-                class="segmented-btn"
-                id="filter-google"
-                data-filter="google"
-                aria-pressed="false"
-              >
-                Google
-              </button>
-              <button
-                type="button"
-                class="segmented-btn"
-                id="filter-microsoft"
-                data-filter="microsoft"
-                aria-pressed="false"
-              >
-                Microsoft
-              </button>
-              <button
-                type="button"
-                class="segmented-btn"
-                id="filter-earlier"
-                data-filter="earlier"
-                aria-pressed="false"
-              >
-                Earlier
-              </button>
+          <div class="track-scroll" id="track-scroll">
+            <div class="track" role="group" aria-label="Career timeline, 2014 to today">
+              <div class="track-ticks" aria-hidden="true">
+                <span class="tick" style="--y: 2014"><span>2014</span></span>
+                <span class="tick" style="--y: 2015"><span>2015</span></span>
+                <span class="tick" style="--y: 2016"><span>2016</span></span>
+                <span class="tick" style="--y: 2017"><span>2017</span></span>
+                <span class="tick" style="--y: 2018"><span>2018</span></span>
+                <span class="tick" style="--y: 2019"><span>2019</span></span>
+                <span class="tick" style="--y: 2020"><span>2020</span></span>
+                <span class="tick" style="--y: 2021"><span>2021</span></span>
+                <span class="tick" style="--y: 2022"><span>2022</span></span>
+                <span class="tick" style="--y: 2023"><span>2023</span></span>
+                <span class="tick" style="--y: 2024"><span>2024</span></span>
+                <span class="tick" style="--y: 2025"><span>2025</span></span>
+                <span class="tick" style="--y: 2026"><span>2026</span></span>
+              </div>
+
+              <div class="track-plot">
+                <button type="button" class="bar bar--edu" data-key="iit" data-target="edu-iit"
+                  style="--s: 2014.55; --e: 2018.45; --h: 0.36"
+                  aria-label="IIT Kharagpur, Bachelor's in Electrical Engineering, 2014 to 2018">
+                  <span class="bar-label">IIT Kharagpur</span>
+                </button>
+                <button type="button" class="bar bar--small" data-key="ti" data-target="role-ti"
+                  style="--s: 2017.33; --e: 2017.58; --h: 0.5"
+                  aria-label="Texas Instruments, Summer Intern, May to July 2017">
+                  <span class="bar-label">TI</span>
+                </button>
+                <button type="button" class="bar" data-key="cs" data-target="role-cs"
+                  style="--s: 2018.5; --e: 2020.25; --h: 0.58"
+                  aria-label="Credit Suisse, Analyst, July 2018 to April 2020">
+                  <span class="bar-label">Credit Suisse</span>
+                </button>
+                <button type="button" class="bar" data-key="ms1" data-target="role-microsoft"
+                  style="--s: 2020.25; --e: 2021.67; --h: 0.66"
+                  aria-label="Microsoft, Software Engineer, April 2020 to September 2021">
+                  <span class="bar-label">Microsoft L60</span>
+                </button>
+                <button type="button" class="bar" data-key="ms2" data-target="role-microsoft"
+                  style="--s: 2021.67; --e: 2024.17; --h: 0.76"
+                  aria-label="Microsoft, Software Engineer II, September 2021 to March 2024">
+                  <span class="bar-label">L61 to L62</span>
+                </button>
+                <button type="button" class="bar" data-key="ms3" data-target="role-microsoft"
+                  style="--s: 2024.17; --e: 2025.0; --h: 0.86"
+                  aria-label="Microsoft, Senior Software Engineer, March 2024 to January 2025">
+                  <span class="bar-label">L63</span>
+                </button>
+                <button type="button" class="bar bar--signal" data-key="google" data-target="role-google"
+                  style="--s: 2025.08; --e: 2026.92; --h: 1"
+                  aria-label="Google, Senior Software Engineer, February 2025 to present">
+                  <span class="bar-label">Google</span>
+                </button>
+              </div>
             </div>
           </div>
 
-          <div class="ledger" id="experience-ledger">
-            <article class="ledger-entry" data-group="google">
-              <div class="ledger-meta">
-                <span class="ledger-dates">Feb 2025 to Present</span>
-                <span>Full-time, Hybrid</span>
-                <span>Bengaluru, Karnataka, India</span>
+          <ol class="ledger">
+            <li class="entry" id="role-google" data-keys="google">
+              <div class="entry-when">
+                <span class="entry-dates">Feb 2025 to Present</span>
+                <span>Bengaluru · Hybrid</span>
               </div>
-              <div class="ledger-content">
-                <h3 class="ledger-company">Google</h3>
-                <p class="ledger-role">
-                  Senior Software Engineer, Google SecOps
-                </p>
-                <p class="ledger-description">
-                  Building Agentic AI workflows at scale for the Data
-                  Normalization and Parsing team. Automating parser generation
-                  to turn raw security telemetry into structured, queryable data
-                  faster and at greater scale than manual pipelines allow.
+              <div class="entry-what">
+                <h3 class="entry-company">Google</h3>
+                <p class="entry-role">Senior Software Engineer, Google SecOps</p>
+                <p class="entry-desc">
+                  Building Agentic Workflows at scale for the Data Normalization
+                  team, with a focus on automating parser generation for raw
+                  security telemetry.
                 </p>
               </div>
-            </article>
+            </li>
 
-            <article class="ledger-entry" data-group="microsoft">
-              <div class="ledger-meta">
-                <span class="ledger-dates">Apr 2020 to Jan 2025</span>
-                <span>4 yrs 10 mos, Full-time</span>
-                <span>Bengaluru, Karnataka, India</span>
+            <li class="entry" id="role-microsoft" data-keys="ms1 ms2 ms3">
+              <div class="entry-when">
+                <span class="entry-dates">Apr 2020 to Jan 2025</span>
+                <span>4 yrs 10 mos · Bengaluru</span>
               </div>
-              <div class="ledger-content">
-                <h3 class="ledger-company">Microsoft</h3>
-                <p class="ledger-role">
-                  Engineering progression from L60 to L63
-                </p>
-
-                <ol class="progression-list">
-                  <li class="progression-item">
-                    <p class="progression-title">
-                      Senior Software Engineer (L63)
-                    </p>
-                    <p class="progression-sub">
-                      Mar 2024 to Jan 2025 (11 mos) · Bengaluru, Karnataka, India
-                    </p>
+              <div class="entry-what">
+                <h3 class="entry-company">Microsoft</h3>
+                <p class="entry-role">Software Engineer to Senior Software Engineer</p>
+                <ol class="prog">
+                  <li class="prog-item" data-prog="ms3">
+                    <p class="prog-title">Senior Software Engineer (L63)</p>
+                    <p class="prog-when">Mar 2024 to Jan 2025 · 11 mos</p>
                   </li>
-                  <li class="progression-item">
-                    <p class="progression-title">
-                      Software Engineer II (L61 to L62)
-                    </p>
-                    <p class="progression-sub">
-                      Sep 2021 to Mar 2024 (2 yrs 7 mos)
-                    </p>
+                  <li class="prog-item" data-prog="ms2">
+                    <p class="prog-title">Software Engineer II (L61 to L62)</p>
+                    <p class="prog-when">Sep 2021 to Mar 2024 · 2 yrs 7 mos</p>
                   </li>
-                  <li class="progression-item">
-                    <p class="progression-title">Software Engineer (L60)</p>
-                    <p class="progression-sub">
-                      Apr 2020 to Sep 2021 (1 yr 6 mos) · India
-                    </p>
+                  <li class="prog-item" data-prog="ms1">
+                    <p class="prog-title">Software Engineer (L60)</p>
+                    <p class="prog-when">Apr 2020 to Sep 2021 · 1 yr 6 mos</p>
                   </li>
                 </ol>
               </div>
-            </article>
+            </li>
 
-            <article class="ledger-entry" data-group="earlier">
-              <div class="ledger-meta">
-                <span class="ledger-dates">Jul 2018 to Apr 2020</span>
-                <span>1 yr 10 mos, Full-time</span>
-                <span>Pune, India</span>
+            <li class="entry" id="role-cs" data-keys="cs">
+              <div class="entry-when">
+                <span class="entry-dates">Jul 2018 to Apr 2020</span>
+                <span>1 yr 10 mos · Pune</span>
               </div>
-              <div class="ledger-content">
-                <h3 class="ledger-company">Credit Suisse</h3>
-                <p class="ledger-role">Analyst (Software Developer)</p>
-                <p class="ledger-description">
-                  Software developer building production enterprise systems in
-                  the Pune engineering center following graduation from IIT
-                  Kharagpur.
-                </p>
+              <div class="entry-what">
+                <h3 class="entry-company">Credit Suisse</h3>
+                <p class="entry-role">Analyst (Software Developer)</p>
               </div>
-            </article>
+            </li>
 
-            <article class="ledger-entry" data-group="earlier">
-              <div class="ledger-meta">
-                <span class="ledger-dates">May 2017 to Jul 2017</span>
-                <span>3 mos, Internship</span>
-                <span>Bengaluru, Karnataka, India</span>
+            <li class="entry" id="role-ti" data-keys="ti">
+              <div class="entry-when">
+                <span class="entry-dates">May 2017 to Jul 2017</span>
+                <span>3 mos · Bengaluru</span>
               </div>
-              <div class="ledger-content">
-                <h3 class="ledger-company">Texas Instruments</h3>
-                <p class="ledger-role">Summer Intern</p>
-                <p class="ledger-description">
+              <div class="entry-what">
+                <h3 class="entry-company">Texas Instruments</h3>
+                <p class="entry-role">Summer Intern</p>
+                <p class="entry-desc">
                   Worked with the High Performance Analog Interface Transceivers
                   test team on an IO-Link device.
                 </p>
               </div>
-            </article>
-          </div>
+            </li>
+          </ol>
         </div>
       </section>
 
-      <!-- Education Section -->
-      <section
-        class="section"
-        id="education"
-        aria-labelledby="education-heading"
-      >
+      <!-- Education and recognition -->
+      <section class="section section--paper" id="recognition" aria-labelledby="recognition-title">
         <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" id="education-heading">Education</h2>
+          <h2 class="section-title" id="recognition-title">Education and recognition</h2>
+
+          <div class="figures">
+            <div class="figure">
+              <p class="figure-num" data-count="48">48</p>
+              <p class="figure-label">All India Rank, KVPY Scholar</p>
+              <p class="figure-detail">Department of Science and Technology, Government of India · 2014</p>
+            </div>
+            <div class="figure">
+              <p class="figure-num" data-count="792">792</p>
+              <p class="figure-label">All India Rank, JEE Advanced</p>
+              <p class="figure-detail">Joint Entrance Examination · May 2014</p>
+            </div>
+            <div class="figure">
+              <p class="figure-num" data-count="99.11">99.11</p>
+              <p class="figure-label">Percentile, CAT</p>
+              <p class="figure-detail">Common Admission Test · Nov 2019</p>
+            </div>
           </div>
 
-          <div class="education-grid">
-            <article class="edu-item">
-              <span class="edu-years">2014 to 2018</span>
-              <h3 class="edu-school">
-                Indian Institute of Technology, Kharagpur
-              </h3>
-              <p class="edu-degree">
-                Bachelor's Degree, Electrical Engineering
-              </p>
-              <p class="edu-detail">
-                GPA: 8.47. Activities and societies: Technology Dramatics
-                Society: Encore, Inter Hall Dramatics Team (RK).
-              </p>
-            </article>
-
-            <article class="edu-item">
-              <span class="edu-years">2003 to 2014</span>
-              <h3 class="edu-school">S.D. Jain Modern School, Surat</h3>
-              <p class="edu-degree">High School (CBSE)</p>
-              <p class="edu-detail">Grade: 97.8%.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- Honors, Benchmarks & Certifications -->
-      <section
-        class="section"
-        id="recognition"
-        aria-labelledby="recognition-heading"
-      >
-        <div class="container">
-          <div class="section-header">
-            <h2 class="section-title" id="recognition-heading">
-              Recognition and credentials
-            </h2>
-          </div>
-
-          <ul class="index-list">
-            <li class="index-row">
-              <span class="index-primary">KVPY Scholar</span>
-              <span class="index-issuer">
-                Department of Science and Technology, Government of India · Jan
-                2014
-              </span>
-              <span class="index-result">All India Rank 48</span>
-            </li>
-
-            <li class="index-row">
-              <span class="index-primary">
-                JEE Advanced (formerly IIT-JEE)
-              </span>
-              <span class="index-issuer">
-                Joint Entrance Examination · May 2014
-              </span>
-              <span class="index-result">All India Rank 792</span>
-            </li>
-
-            <li class="index-row">
-              <span class="index-primary">CAT</span>
-              <span class="index-issuer">
-                Common Admission Test for graduate management programmes · Nov
-                2019
-              </span>
-              <span class="index-result">99.11 Percentile</span>
-            </li>
-
-            <li class="index-row">
-              <span class="index-primary">
-                Neural Networks and Deep Learning
-              </span>
-              <span class="index-issuer">
-                Coursera · Issued Dec 2021 · Credential ID RCXCRR57K86Y
-              </span>
-              <span class="index-result">
-                <a
-                  class="index-link"
-                  href="https://www.coursera.org/account/accomplishments/certificate/RCXCRR57K86Y"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View credential
-                </a>
-              </span>
-            </li>
-
-            <li class="index-row">
-              <span class="index-primary">Learning GraphQL</span>
-              <span class="index-issuer">
-                LinkedIn Learning · Issued Jul 2020
-              </span>
-              <span class="index-result">
-                <a
-                  class="index-link"
-                  href="https://www.linkedin.com/learning/certificates/22c598bd0a6a1c2e0619d34a01bcf35897a5df0d69ad34834c04d12cf7c0eff4/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  View credential
-                </a>
-              </span>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <!-- Contact Band -->
-      <section class="contact-band" id="contact" aria-labelledby="contact-heading">
-        <div class="container">
-          <div class="contact-grid">
-            <div>
-              <h2 class="section-title" id="contact-heading">Get in touch</h2>
-              <p class="contact-copy">
-                Always glad to connect on Agentic AI workflows, automated parser
-                generation, large-scale security telemetry, and systems
-                engineering.
-              </p>
-              <div class="contact-actions">
-                <a
-                  class="btn-primary"
-                  id="footer-linkedin-cta"
-                  href="https://www.linkedin.com/in/parth-jinwala-14355141/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>Message on LinkedIn</span>
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 16 16"
-                    fill="none"
-                    aria-hidden="true"
-                  >
-                    <path
-                      d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25"
-                      stroke="currentColor"
-                      stroke-width="1.75"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </a>
+          <div class="split">
+            <div id="education">
+              <h3 class="block-title">Education</h3>
+              <div class="item" id="edu-iit" data-keys="iit">
+                <p class="item-meta">2014 to 2018</p>
+                <p class="item-title">Indian Institute of Technology, Kharagpur</p>
+                <p class="item-sub">Bachelor's Degree, Electrical Engineering · GPA 8.47</p>
+                <p class="item-detail">Technology Dramatics Society: Encore, Inter Hall Dramatics Team (RK)</p>
+              </div>
+              <div class="item">
+                <p class="item-meta">2003 to 2014</p>
+                <p class="item-title">S.D. Jain Modern School, Surat</p>
+                <p class="item-sub">High School (CBSE) · 97.8%</p>
               </div>
             </div>
 
-            <ul class="profile-links-list" aria-label="External profiles">
-              <li>
-                <a
-                  class="profile-link-row"
-                  href="https://www.linkedin.com/in/parth-jinwala-14355141/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>LinkedIn</span>
-                  <span>parth-jinwala-14355141 ↗</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="profile-link-row"
-                  href="https://github.com/parthjinwala"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>GitHub</span>
-                  <span>@parthjinwala ↗</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  class="profile-link-row"
-                  href="https://github.com/parthjinwala/blog"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span>Personal blog repository</span>
-                  <span>parthjinwala/blog ↗</span>
-                </a>
-              </li>
-            </ul>
+            <div>
+              <h3 class="block-title">Certifications</h3>
+              <div class="item">
+                <p class="item-meta">Coursera · Dec 2021</p>
+                <p class="item-title">Neural Networks and Deep Learning</p>
+                <p class="item-detail">
+                  Credential ID RCXCRR57K86Y ·
+                  <a class="inline-link" href="https://www.coursera.org/account/accomplishments/certificate/RCXCRR57K86Y" target="_blank" rel="noopener noreferrer">View credential</a>
+                </p>
+              </div>
+              <div class="item">
+                <p class="item-meta">LinkedIn Learning · Jul 2020</p>
+                <p class="item-title">Learning GraphQL</p>
+                <p class="item-detail">
+                  <a class="inline-link" href="https://www.linkedin.com/learning/certificates/22c598bd0a6a1c2e0619d34a01bcf35897a5df0d69ad34834c04d12cf7c0eff4/" target="_blank" rel="noopener noreferrer">View credential</a>
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>
-    </main>
 
-    <footer class="site-footer">
-      <div class="container footer-inner">
-        <span>Parth Jinwala</span>
-        <span>Bengaluru, Karnataka, India · parthjinwala.github.io</span>
-      </div>
-    </footer>
+      <!-- Contact -->
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="contact-stage" id="contact-stage">
+          <canvas class="flow-canvas" id="contact-canvas" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="container contact-grid">
+          <div>
+            <h2 class="section-title" id="contact-title">Let's talk</h2>
+            <p class="contact-copy">
+              Happy to compare notes on Agentic AI, parser generation, and
+              security data at scale.
+            </p>
+            <a class="btn" id="contact-cta" href="https://www.linkedin.com/in/parth-jinwala-14355141/" target="_blank" rel="noopener noreferrer">
+              Message on LinkedIn
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.75M11.5 4.5V10.25" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+          </div>
+
+          <ul class="link-list" aria-label="Profiles">
+            <li>
+              <a href="https://www.linkedin.com/in/parth-jinwala-14355141/" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span>parth-jinwala-14355141 ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/parthjinwala" target="_blank" rel="noopener noreferrer">
+                GitHub <span>@parthjinwala ↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/parthjinwala/blog" target="_blank" rel="noopener noreferrer">
+                Blog <span>parthjinwala/blog ↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <footer class="container site-footer">
+          <span>© 2026 Parth Jinwala</span>
+          <span>Bengaluru, India</span>
+        </footer>
+      </section>
+    </main>
 
     <script src="script.js" defer></script>
   </body>
