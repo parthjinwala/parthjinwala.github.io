@@ -1,2 +1,5 @@
 # parthjinwala.github.io
-Personal website and bio of Parth Jinwala — Senior Software Engineer at Google SecOps
+
+Personal bio website for **Parth Jinwala**, Senior Software Engineer at Google SecOps.
+
+Live site: https://parthjinwala.github.io/
